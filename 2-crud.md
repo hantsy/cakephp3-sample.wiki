@@ -64,7 +64,7 @@ Now, run this project, and navigate to the `articles` table list, [http://localh
 
 ![articles](articles.png)
 
-You change the route rules in `config/route.php` file.
+You can change the route rules in `config/route.php` file. e.g.
 
 	$routes->connect('/', ['controller' => 'Articles', 'action' => 'index']);
 
